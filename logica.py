@@ -1,4 +1,9 @@
-def calculator_estadisticas_notas(notas):
+def calcular_estadisticas_notas(notas):
+    # Esta función calcula estadísticas de notas
+    """
+    Calcula estadísticas básicas sobre una lista de calificaciones numéricas.
+    """
+    # --- ESCRIBE TU CÓDIGO AQUÍ ---
     if not notas:
         return {
             "total": 0,
